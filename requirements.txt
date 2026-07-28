@@ -1,0 +1,14 @@
+langchain
+langchain-community
+langgraph
+chromadb
+sentence-transformers
+ollama
+streamlit
+plotly
+pandas
+numpy
+pydantic
+pyyaml
+python-dotenv
+tqdm
